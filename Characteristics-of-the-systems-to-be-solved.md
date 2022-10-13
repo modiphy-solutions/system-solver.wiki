@@ -35,6 +35,8 @@ $$
 
 ## Sparse system
 
+A large number of the Jacobian elements are identically zero
+
 $$
 \mathrm{nnz}\ J \ll n^2
 $$
