@@ -16,7 +16,7 @@ $$
 
 ## Possibly underdetermined systems
 
-* Singularity (reduced rank) in the Jacobian matrix at any $x$ where $F$ is differentiable
+* Singularity (reduced rank) may occur in the Jacobian matrix at any $x$ where $F$ is differentiable
 
 $$
 \mathrm{rank}\ {J(x)} \le n 
@@ -29,9 +29,9 @@ J(x) \equiv \left[ \frac{\partial f}{\partial\ x_1},\ \dots,\ \frac{\partial f}{
 $$
 
 
-* Implies infinitely many solutions (one or more free variables)
+* A singularity, $\mathrm{rank}\ J < n$,  means infinitely many solutions (one or more free variables)
 
-* The goal is either to return one arbitrary solution or to fix some or all free variables at particular values (see [[Fixing free variables|characteristics-of-the-systems-to-be-solved#fixing-free-variables]])
+* If the system is underdetermined, the goal is either to return one arbitrary solution or to fix some or all free variables at particular values (see [[Fixing free variables|characteristics-of-the-systems-to-be-solved#fixing-free-variables]])
 
 ## Sparse system
 
@@ -47,7 +47,7 @@ where $\mathrm{nnz}$ is the number of identically nonzero elements (independent 
 
 Whenever $\mathrm{rank}\ J = m < n$, the implementation of the algorithm should be able to solve the following system:
 
-1. Split the vector $x$ into an $(n-k)\times 1$ subvector $x'$ of unknowns and a $k\times 1$ subvector $x''$ of fixed values, where $k \in \\{ 1, \dots, m \\}$
+1. Split the vector $x$ into an $(n-k)\times 1$ subvector $x'$ of unknowns and a $k\times 1$ subvector $x''$ of fixed values, where $k \in \\{ 1, \dots, n-m \\}$
 
 2. Solve the same system of equations for a reduced number of unknowns, $x'$, taking $x''$ as fixed parameters
 
@@ -55,5 +55,10 @@ $$
 F'(x') \equiv F(\left. x \mid x''=\bar x'' \right.): R^{n-k} \to R^n
 $$
 
+3. It is assumed as granted that the user splits $x$ into $x'$ and $x''$ so that the rank of the Jacobian of the new system, $J'$, is the same as the rank of the original Jacobian
 
+$$
+\mathrm{rank}\ J = \mathrm{rank}\ J' = m
+$$
 
+(this is to make sure the user chooses variables that can truly be treated as free variables)
