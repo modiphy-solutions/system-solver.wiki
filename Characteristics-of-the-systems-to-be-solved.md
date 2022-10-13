@@ -1,4 +1,6 @@
 
+## System of equations
+
 System of $n$ equations in $n$ unknowns
 
 $$
