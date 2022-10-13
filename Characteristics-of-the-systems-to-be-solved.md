@@ -1,6 +1,4 @@
 
-# Characteristics of the systems to be solved
-
 System of $n$ equations in $n$ unknowns
 
 $$
@@ -14,7 +12,7 @@ F(x^\star) = 0
 $$
 
 
-## Possibly underdetermined system
+## Possibly underdetermined systems
 
 * Singularity (reduced rank) in the Jacobian matrix at any $x$ where $F$ is differentiable
 
