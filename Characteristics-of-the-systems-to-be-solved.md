@@ -45,14 +45,14 @@ where $\mathrm{nnz}$ is the number of identically nonzero elements (independent 
 
 ## Fixing free variables
 
-Whenever $\mathrm{rank} = m < n$, the implementation of the algorithm should be able to solve the following system:
+Whenever $\mathrm{rank} J = m < n$, the implementation of the algorithm should be able to solve the following system:
 
-1. Split the vector $x$ into an $(n-k)\times 1$ subvector $x^\dagger$ of unknowns and a $k\times 1$ subvector $x^\ddagger$ of fixed values, where $k \in \\{ 1, \dots, m \\}$
+1. Split the vector $x$ into an $(n-k)\times 1$ subvector $x'$ of unknowns and a $k\times 1$ subvector $x''$ of fixed values, where $k \in \\{ 1, \dots, m \\}$
 
-2. Solve the same system of equations for a reduced number of unknowns, $x^\dagger$, taking $x^\ddagger$ as fixed parameters
+2. Solve the same system of equations for a reduced number of unknowns, $x'$, taking $x''$ as fixed parameters
 
 $$
-F^\dagger(x^\dagger): R^{n-k} \to R^n
+F'(x') \equiv F(\left. x \mid x''=\bar x'' \right.): R^{n-k} \to R^n
 $$
 
 
