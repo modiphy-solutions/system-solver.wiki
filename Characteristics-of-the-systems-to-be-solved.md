@@ -22,8 +22,6 @@ $$
 \mathrm{rank}\ {J(x)} \le n 
 $$
 
-where
-
 $$
 J(x) \equiv \left[ \frac{\partial f}{\partial\ x_1},\ \dots,\ \frac{\partial f}{\partial\ x_n} \right]
 $$
