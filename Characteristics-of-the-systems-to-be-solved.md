@@ -47,7 +47,7 @@ Whenever $\mathrm{rank}\ J = m < n$, the implementation of the algorithm should 
 
 1. Split the vector $x$ into an $(n-k)\times 1$ subvector $x'$ of unknowns and a $k\times 1$ subvector $x''$ of fixed values, where $k \in \\{ 1, \dots, n-m \\}$
 
-2. It is assumed as granted that the the vector $x$ is split into $x'$ and $x''$ so that the rank of the Jacobian of the new system, $J'$, is the same as the rank of the original Jacobian, evaluated at any point where differentiable (this is to make sure that $x''$ are truly free variables...)
+2. It is assumed as granted that the the vector $x$ is split into $x'$ and $x''$ so that the rank of the Jacobian of the new system, $J',$ is the same as the rank of the original Jacobian, evaluated at any point where differentiable (this is to make sure that $x''$ are truly free variables...)
 
 $$
 \mathrm{rank}\ J = \mathrm{rank}\ J' = m
