@@ -31,7 +31,7 @@ $$
 
 * Implies infinitely many solutions (one or more free variables)
 
-* The goal is either to return one arbitrary solution  or to fix some or all free varibles at particular values, and solve (effectively) an exactly detetermined system (see [[Fixing|characteristics-of-the-systems-to-be-solved#fixing-free-variables]]
+* The goal is either to return one arbitrary solution  or to fix some or all free varibles at particular values, and solve (effectively) an exactly detetermined system (see [[Fixing free variables|characteristics-of-the-systems-to-be-solved#fixing-free-variables]])
 
 ## Sparse system
 
