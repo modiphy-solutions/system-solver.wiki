@@ -14,7 +14,7 @@ F(x^\star) = 0
 $$
 
 
-## Possibly underdetermined systems
+## Possibly underdetermined system
 
 * Singularity (reduced rank) may occur in the Jacobian matrix at any $x$ where $F$ is differentiable
 
